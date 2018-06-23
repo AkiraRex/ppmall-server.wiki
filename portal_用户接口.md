@@ -14,21 +14,21 @@ fail
 > }   
 success
 
-> {
->     "status": 0,
->     "data": {
->         "id": 12,
->         "username": "aaa",
->         "email": "aaa@163.com",
->         "phone": null,
->         "role": 0,
->         "createTime": 1479048325000,
->         "updateTime": 1479048325000
->     }
-}
+> {   
+>     "status": 0,   
+>     "data": {   
+>         "id": 12,   
+>         "username": "aaa",   
+>         "email": "aaa@163.com",   
+>         "phone": null,   
+>         "role": 0,   
+>         "createTime": 1479048325000,   
+>         "updateTime": 1479048325000   
+>     }   
+}   
 ## 2.注册 /user/register.do
 
-request
+**request**
 
 username,password,email,phone,question,answer
 response
@@ -51,12 +51,12 @@ fail
 
 /check_valid.do?str=admin&type=username就是检查用户名。
 
-request
+**request**
 
 str,type
 str可以是用户名也可以是email。对应的type是username和email
 
-response
+**response**
 
 success
 
@@ -74,10 +74,10 @@ fail
 
 ## 4.获取登录用户信息 /user/get_user_info.do
 
-request
+**request**
 
 无参数
-response
+**response**
 
 success
 
