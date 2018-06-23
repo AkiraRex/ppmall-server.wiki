@@ -8,10 +8,10 @@
 **response**
 > fail
 
-{
-    "status": 1,
-    "msg": "密码错误"
-}
+> {
+>     "status": 1,
+>     "msg": "密码错误"
+> }
 success
 
 {
