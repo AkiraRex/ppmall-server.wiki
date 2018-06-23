@@ -6,7 +6,7 @@
 > username,password
 
 **response**
-> fail
+fail
 
 > {     
 >    "status": 1,     
@@ -14,17 +14,17 @@
 > }   
 success
 
-{
-    "status": 0,
-    "data": {
-        "id": 12,
-        "username": "aaa",
-        "email": "aaa@163.com",
-        "phone": null,
-        "role": 0,
-        "createTime": 1479048325000,
-        "updateTime": 1479048325000
-    }
+> {
+>     "status": 0,
+>     "data": {
+>         "id": 12,
+>         "username": "aaa",
+>         "email": "aaa@163.com",
+>         "phone": null,
+>         "role": 0,
+>         "createTime": 1479048325000,
+>         "updateTime": 1479048325000
+>     }
 }
 ## 2.注册 /user/register.do
 
